@@ -1,0 +1,6 @@
+{
+    "name": "simple-erp-removed-node",
+    "version": "1.0.0",
+    "description": "Placeholder package.json removed Node runtime; project migrated to PHP",
+    "private": true
+}
